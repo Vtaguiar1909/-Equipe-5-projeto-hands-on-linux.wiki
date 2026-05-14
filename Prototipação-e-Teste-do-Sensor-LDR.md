@@ -4,7 +4,7 @@
 
 2) Informações coletadas pela serial.
 
-_ Luz da sala de aula:
+* Luz da sala de aula:
 <img width="626" height="223" alt="image" src="https://github.com/user-attachments/assets/483542d2-e403-43cf-9ae7-e19c23481932" />
 
 - Sombra aplicada:
