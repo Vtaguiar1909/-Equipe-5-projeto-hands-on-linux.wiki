@@ -3,7 +3,8 @@
 [main.cpp](https://github.com/user-attachments/files/27825125/main.cpp)
 
 2) Prints do Monitor Serial.
-
+<img width="1920" height="1080" alt="Screenshot_20260515_200007" src="https://github.com/user-attachments/assets/c5d4d018-e7cd-4fea-a307-aa691bc4b629" />
+<img width="1920" height="1080" alt="Screenshot_20260515_200136" src="https://github.com/user-attachments/assets/5fc5b5e6-df73-4788-8c2b-26d33e1a7c23" />
 
 3) Explique como você normalizou os valores do LDR (0-4095 para 0-100) e do LED (0-100 para 0-255).
 
