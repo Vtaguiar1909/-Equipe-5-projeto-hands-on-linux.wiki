@@ -24,4 +24,10 @@ Liste os comandos utilizados para compilar, carregar e descarregar o driver (ess
     - Comando para visualizar os logs do kernel: dmesg -w
     - Comando para descarregar o módulo: sudo rmmod probe_2025
 
+Dificuldades encontradas: Integraćão com a parte de hardware do sistema. 
+
+Ajuda dos integrantes: Denis ajudou cedendo o esp32 para pegar os valores do VendorID e deviceID do dispositivo. 
+
+Autor: Raphael Mello
+
 
