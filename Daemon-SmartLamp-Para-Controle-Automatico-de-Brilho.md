@@ -7,8 +7,10 @@
 <img width="600" height="300" alt="exemplo-funcionamento1" src="https://github.com/user-attachments/assets/1c714d29-c1ee-4bf6-8b0c-3ee0fbea1911" />
 
 - Um print dos logs do systemd ou do servico ativo.
+<img width="889" height="367" alt="Screenshot From 2026-05-18 21-24-48" src="https://github.com/user-attachments/assets/24ecdfc0-170c-4f13-9a8f-064e763b190a" />
 
 
-- Dificuldades encontradas foram testar o daemon para ver se funcionava.
+
+- A maior dificuldade encontrada foi entender o workflow do projeto, assim como entender como o script de serviço funcionava.
 - Vitor Aguiar: desenvolvimento do script para para funções de leitura e escrita, Kamilla: Conversão do LDR para 0-100/implementação do daemon no serviço e teste.
 
